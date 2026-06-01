@@ -1,0 +1,29 @@
+# Python virtual environment
+pose_env/
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Generated music (recreated automatically on first run by webcam/music_gen.py)
+webcam/assets/music/
+
+# Runtime status files created by the BLE server
+hub_status.txt
+hub_ready.flag
+
+# Windows shortcuts (machine-specific absolute paths - recreate locally)
+*.lnk
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/
