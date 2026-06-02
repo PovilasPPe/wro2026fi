@@ -1,21 +1,114 @@
-MIT License
+Educational and Non-Commercial Use License
 
-Copyright (c) 2026 MTKC Dance Robot Team
+Copyright (c) 2026 MTKC Dance Robot Team. All rights reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+IMPORTANT — READ CAREFULLY: This license is not the MIT License or other
+permissive open-source terms. Use of the Software is permitted only under the
+conditions below.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. Definitions
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+   1.1 "Software" means this repository and all of its contents, including
+       source code, documentation, media, choreography data, build
+       instructions, and derivative works based thereon.
+
+   1.2 "Licensor" means the copyright holder(s) identified above.
+
+   1.3 "You" means any individual or organization that obtains or uses a copy
+       of the Software.
+
+   1.4 "Educational Purposes" means non-commercial activities whose primary
+       aim is learning or teaching, including but not limited to:
+       (a) personal study, experimentation, and skill development;
+       (b) classroom instruction, workshops, clubs, and supervised training;
+       (c) demonstrations, exhibitions, and competitions conducted primarily
+           for education (including student robotics events), where no fee is
+           charged for access to the Software itself and no Commercial Use occurs.
+
+   1.5 "Commercial Use" means any use, reproduction, distribution, or
+       exploitation of the Software (in whole or in part) undertaken for profit
+       or in connection with a for-profit activity, including but not limited to:
+       (a) selling, licensing, or sublicensing the Software or derivative works;
+       (b) incorporating the Software into a product or service offered for
+           sale or for a fee;
+       (c) using the Software in paid performances, paid courses, consulting,
+           or other revenue-generating services;
+       (d) advertising, marketing, or promotional use intended to drive sales
+           or paid enrollment; or
+       (e) any use by a for-profit entity outside a bona fide Educational
+           Purpose as defined above.
+
+2. Grant of License
+
+   Subject to Your compliance with this license, the Licensor grants You a
+   limited, non-exclusive, non-transferable, royalty-free license to use, copy,
+   modify, and distribute the Software solely for Educational Purposes.
+
+3. Restrictions
+
+   You may not, and may not permit any third party to:
+
+   (a) use the Software for any Commercial Use;
+
+   (b) remove or alter copyright, license, or attribution notices;
+
+   (c) sublicense the Software on terms broader than those granted here; or
+
+   (d) represent that the Software is endorsed by the Licensor without prior
+       written permission.
+
+   Any use not expressly permitted by this license is reserved by the Licensor.
+
+4. Redistribution
+
+   If You distribute copies or modified versions of the Software, You must:
+
+   (a) include a copy of this license with each distribution;
+
+   (b) retain all copyright and attribution notices; and
+
+   (c) ensure recipients are bound by this license and use the Software only
+       for Educational Purposes.
+
+5. Commercial Licensing
+
+   Commercial Use requires a separate written agreement with the Licensor.
+   Unauthorized Commercial Use is not licensed and may constitute copyright
+   infringement.
+
+6. Disclaimer of Warranty
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT. THE LICENSOR
+   DOES NOT WARRANT THAT THE SOFTWARE WILL BE ERROR-FREE, SAFE FOR ANY
+   PARTICULAR APPLICATION, OR SUITABLE FOR ROBOTICS OR HARDWARE DEPLOYMENT.
+
+7. Limitation of Liability
+
+   TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE
+   LICENSOR BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR
+   PUNITIVE DAMAGES, OR ANY LOSS OF PROFITS, DATA, GOODWILL, OR OTHER INTANGIBLE
+   LOSSES, ARISING OUT OF OR RELATED TO YOUR USE OF THE SOFTWARE, EVEN IF
+   ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+   IN NO EVENT SHALL THE LICENSOR'S AGGREGATE LIABILITY EXCEED ZERO (0) EURO,
+   EXCEPT WHERE LIABILITY CANNOT BE EXCLUDED OR LIMITED BY LAW.
+
+8. Termination
+
+   This license terminates automatically if You breach any term of this
+   license. Upon termination, You must cease all use and destroy copies of the
+   Software in Your possession or control. Sections 6, 7, and 9 survive
+   termination.
+
+9. General
+
+   This license constitutes the entire agreement regarding use of the Software
+   under these terms. If any provision is held unenforceable, the remaining
+   provisions remain in effect. No waiver of any term shall be deemed a further
+   or continuing waiver. This license is governed by the laws of the Republic
+   of Lithuania, without regard to conflict-of-law principles.
+
+   For permissions beyond this license (including Commercial Use), contact the
+   copyright holder through the project repository or MTKC.

@@ -21,7 +21,7 @@ Created by **Povilas P.** for **MTKC** ([mtkc.lt](https://www.mtkc.lt)).
 | [Launchers & shortcuts](#launchers--shortcuts) | One-click `.bat` files and desktop shortcuts (Windows) |
 | [Controls](#controls) | Keyboard and mouse |
 | [Project structure](#project-structure) | Folder layout |
-| [License](#license) | MIT |
+| [License](#license) | Educational use only (non-commercial) |
 
 ---
 
@@ -273,4 +273,6 @@ pybricks/      Program that runs on the SPIKE Prime hub
 
 ## License
 
-Released under the [MIT License](LICENSE).
+Released under the [Educational and Non-Commercial Use License](LICENSE).
+
+You may use, modify, and share this project **only for learning and teaching** (including classroom use, clubs, and educational robotics events). **Commercial use and any use for profit are not permitted** without separate written permission from the copyright holder. See [LICENSE](LICENSE) for full terms.
